@@ -13,17 +13,23 @@ Aplikasi berbasis **Streamlit** untuk memprediksi harga rumah berdasarkan karakt
 - Deteksi otomatis format fitur model
 - Interface sederhana menggunakan **Streamlit**
 
-## 🧠 Parameter Prediksi
-Pengguna dapat memasukkan informasi berikut:
-- Jumlah kamar tidur
-- Jumlah kamar mandi
-- Luas tanah (m²)
-- Luas bangunan (m²)
-- Jumlah lantai
-- Kota lokasi properti
-- Jenis furnishing
+## Variabel yang Digunakan
+- `bedrooms` : jumlah kamar tidur
+- `bathrooms` : jumlah kamar mandi
+- `land_size_m2` : luas tanah (m²)
+- `building_size_m2` : luas bangunan (m²)
+- `floors` : jumlah lantai
+- `city` : lokasi kota properti
+- `furnishing` : kategori furnishing rumah
+- `price` : harga rumah (target prediksi)
 
-### Kota yang Didukung
+## Kategori Furnishing
+- Baru
+- Furnished
+- Semi Furnished
+- Unfurnished
+  
+## Kota yang Didukung
 - Bekasi
 - Bogor
 - Depok
@@ -34,12 +40,6 @@ Pengguna dapat memasukkan informasi berikut:
 - Jakarta Utara
 - Tangerang
 
-### Kategori Furnishing
-- Baru
-- Furnished
-- Semi Furnished
-- Unfurnished
-
 ## 🛠️ Teknologi yang Digunakan
 - **Python**
 - **Streamlit**
@@ -47,10 +47,3 @@ Pengguna dapat memasukkan informasi berikut:
 - **NumPy**
 - **Pickle**
 - **Scikit-Learn** (untuk model machine learning)
-
-## 📂 Struktur Project
-```bash
-├── prediksiapp.py      # Aplikasi utama Streamlit
-├── full_model.pkl      # Model machine learning tersimpan
-├── requirements.txt    # Dependencies project
-└── README.md
