@@ -1,4 +1,4 @@
-# 🏡 Prediksi Harga Rumah dengan Machine Learning
+# 🏡 Prediksi Harga Rumah di Jabodetabek Menggunakan Model _Machine Learning_
 
 Aplikasi berbasis **Streamlit** untuk memprediksi harga rumah berdasarkan karakteristik properti seperti jumlah kamar, luas tanah, luas bangunan, lokasi kota, dan jenis furnishing. Model machine learning dimuat dari file `.pkl` dan mendukung input adaptif (raw maupun one-hot encoded).
 
